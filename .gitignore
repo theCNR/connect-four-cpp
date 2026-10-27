@@ -1,0 +1,47 @@
+# C++ build output
+build/
+cmake-build-*/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.pch
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+
+# CMake-generated files (including in-source configuration artifacts)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+Makefile
+Testing/
+
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+Win32/
+*.user
+*.suo
+
+# VS Code local state; allow shareable project settings and task definitions.
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
