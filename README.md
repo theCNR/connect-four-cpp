@@ -90,6 +90,4 @@ g++ -std=c++11 -Wall -Wextra -Wpedantic -I .\src .\tests\GameTests.cpp .\src\Cel
 .\ConnectFourTests.exe
 ~~~
 
-## Academic attribution
 
-This repository starts from the Connect Four OOP HW4 coursework supplied under the name Yusuf Çınar (student number 230104004058). The work here improves and documents that starting project; it does not present the original homework as entirely new work.
